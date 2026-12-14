@@ -13,6 +13,7 @@ export const profile = {
   phone: "+91 90429 05620",
   phoneRaw: "+919042905620",
   whatsapp: "https://wa.me/919042905620",
+  linkedin: "https://www.linkedin.com/in/naveenkumar-neelakandan-07a209189/",
   location: "Tamil Nadu, India",
   education: "B.E. Computer Science & Engineering — Erode Sengunthar Engineering College",
   resume: "/Naveen_Kumar_N_Resume.pdf",

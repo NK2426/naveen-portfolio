@@ -7,11 +7,14 @@ export default function Magnetic({
   className,
   href,
   strength = 0.3,
+  external = false,
 }: {
   children: ReactNode;
   className?: string;
   href: string;
   strength?: number;
+  /** Opens in a new tab, for links that leave the site. */
+  external?: boolean;
 }) {
   const ref = useRef<HTMLAnchorElement>(null);
 
@@ -28,7 +31,8 @@ export default function Magnetic({
   };
 
   return (
-    <a ref={ref} href={href} className={className} onMouseMove={onMove} onMouseLeave={reset}>
+    <a ref={ref} href={href} className={className} onMouseMove={onMove} onMouseLeave={reset}
+      {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
       {children}
     </a>
   );

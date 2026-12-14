@@ -35,6 +35,9 @@ export default function Contact() {
           <Magnetic href={`tel:${profile.phoneRaw}`} className="btn btn-ghost">
             {profile.phone}
           </Magnetic>
+          <Magnetic href={profile.linkedin} className="btn btn-ghost" external>
+            LinkedIn ↗
+          </Magnetic>
         </div>
         <div className="contact-cards">
           <a href={profile.whatsapp} className="panel" target="_blank" rel="noopener noreferrer">

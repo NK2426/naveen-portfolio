@@ -102,6 +102,7 @@ export default function Hero() {
           </span>
           <span>{profile.location}</span>
           <a href={`tel:${profile.phoneRaw}`}>{profile.phone}</a>
+          <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         </motion.div>
       </motion.div>
 
