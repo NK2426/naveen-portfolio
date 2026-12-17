@@ -26,7 +26,7 @@ export default function Contact() {
       />
       <Reveal delay={0.1}>
         <p className="contact-sub">
-          Open to senior full stack &amp; AI-backend roles, freelance builds and high-impact collaborations.
+          Open to platform engineering, DevOps &amp; GitHub platform roles, plus senior full stack work.
         </p>
         <div className="ctas center">
           <Magnetic href={`mailto:${profile.email}`} className="btn btn-primary">

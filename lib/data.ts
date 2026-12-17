@@ -1,12 +1,13 @@
 export const profile = {
   name: "Naveen Kumar N",
-  title: "Senior Full Stack Developer",
-  subtitle: "AI-Enabled Backend Engineer",
+  title: "Platform & DevOps Engineer",
+  subtitle: "GitHub · CI/CD · Infrastructure as Code",
   roles: [
+    "Platform & DevOps Engineer",
+    "GitHub Administration & Governance",
+    "GitHub Actions · CI/CD Automation",
+    "Infrastructure as Code",
     "Senior Full Stack Developer",
-    "AI-Enabled Backend Engineer",
-    "System Design & Microservices",
-    "Next.js · NestJS · PostgreSQL",
     "Team Lead & Mentor",
   ],
   email: "naveen2426kumar@gmail.com",
@@ -18,17 +19,17 @@ export const profile = {
   education: "B.E. Computer Science & Engineering — Erode Sengunthar Engineering College",
   resume: "/Naveen_Kumar_N_Resume.pdf",
   summary:
-    "Senior Full Stack Developer with 5.5+ years designing and delivering enterprise web applications across Healthcare, FinTech, ERP, E-Commerce & Raffle platforms — powered by AI automation, scalable architecture & obsessive performance.",
+    "Platform-minded engineer with 5.5+ years shipping enterprise software across Healthcare, Banking, Government, ERP & E-Commerce. I administer GitHub, build GitHub Actions CI/CD pipelines and manage infrastructure as code — so engineering teams can ship securely, consistently and fast.",
 };
 
 export const competencies = [
+  "GitHub Administration",
+  "GitHub Actions & CI/CD",
+  "Infrastructure as Code",
+  "Repo Governance & Security",
+  "Release & Deployment",
   "Full Stack Development",
-  "System Design",
-  "Microservices",
-  "AI & LLM Integration",
-  "Multi-Tenant SaaS",
-  "OCR Automation",
-  "Performance Optimization",
+  "AI in the SDLC",
   "Team Leadership",
 ];
 
@@ -36,13 +37,31 @@ export type SkillGroup = { icon: string; title: string; tags: string[] };
 
 export const skills: SkillGroup[] = [
   {
+    icon: "⎇",
+    title: "GitHub Platform",
+    tags: [
+      "Organisations & Teams",
+      "Repo Permissions",
+      "Branch Protection & Rulesets",
+      "Dependabot",
+      "Secret Scanning",
+      "Code Scanning",
+      "GitHub Apps & Integrations",
+    ],
+  },
+  {
+    icon: "⟳",
+    title: "CI/CD & IaC",
+    tags: ["GitHub Actions", "Reusable Workflows", "Repo Templates", "Infrastructure as Code", "Docker", "Nginx", "PM2"],
+  },
+  {
     icon: "◈",
     title: "Frontend",
     tags: ["Angular", "React.js", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "SCSS", "Bootstrap"],
   },
   { icon: "⬡", title: "Backend", tags: ["Node.js", "Express.js", "NestJS", "TypeORM", "Sequelize"] },
   { icon: "⬢", title: "Database", tags: ["PostgreSQL", "MongoDB", "MySQL"] },
-  { icon: "☁", title: "Cloud & DevOps", tags: ["AWS EC2", "Git", "CI/CD", "Nginx", "PM2", "Docker"] },
+  { icon: "☁", title: "Cloud & Scripting", tags: ["AWS EC2", "Linux", "Git", "JavaScript / TypeScript", "Node.js automation"] },
   {
     icon: "✦",
     title: "AI & Automation",
@@ -74,9 +93,11 @@ export const experience: Job[] = [
       "Built a custom random winner-selection algorithm ensuring fairness, uniqueness & speed at database scale.",
       "Delivered AI-powered invoice validation using OCR + LLM prompt engineering, plus intelligent forms for automated data extraction.",
       "Shipped secure government digital projects for Middle East clients; supported live enterprise onboarding with minimal downtime.",
+      "Administered the team's GitHub organisation — repositories, teams, permissions, branch protection and security features — to keep code changes reviewed and traceable.",
+      "Built GitHub Actions CI/CD pipelines and managed infrastructure as code for consistent, repeatable build, test and production deployments.",
       "Led architecture discussions, production deployments, code reviews & mentored junior developers.",
     ],
-    tags: ["Next.js", "NestJS", "PostgreSQL", "AI / OCR"],
+    tags: ["GitHub Actions", "IaC", "Next.js", "NestJS", "PostgreSQL", "AI / OCR"],
   },
   {
     date: "Dec 2024 — Feb 2025",
@@ -198,6 +219,7 @@ export const achievements = [
   "Improved application performance by up to 50% through targeted optimization.",
   "Reduced API latency by ~30% in production systems.",
   "Led and mentored a team of 5 developers.",
+  "Owned GitHub administration and GitHub Actions CI/CD for production delivery.",
   "Delivered solutions across Healthcare, ERP, FinTech, Government & E-Commerce.",
   "Built scalable backend systems handling large customer datasets.",
 ];
