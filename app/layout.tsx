@@ -24,14 +24,14 @@ const mono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Naveen Kumar N — Platform & DevOps Engineer",
+  title: "Naveen Kumar N — Full Stack & DevOps Engineer",
   description:
-    "Naveen Kumar N — Platform & DevOps Engineer. GitHub administration, GitHub Actions CI/CD and Infrastructure as Code, backed by 5.5+ years building enterprise software.",
-  keywords: ["Platform Engineer", "DevOps", "GitHub Enterprise", "GitHub Actions", "CI/CD", "Infrastructure as Code", "Full Stack Developer", "Next.js", "NestJS", "React", "Node.js", "AI", "OCR", "PostgreSQL", "Naveen Kumar"],
+    "Naveen Kumar N — Full Stack & DevOps Engineer. 5.5+ years building enterprise applications with Next.js, NestJS and Node.js, shipped through GitHub Actions CI/CD and Infrastructure as Code.",
+  keywords: ["Full Stack & DevOps Engineer", "DevOps", "GitHub Enterprise", "GitHub Actions", "CI/CD", "Infrastructure as Code", "Full Stack Developer", "Next.js", "NestJS", "React", "Node.js", "AI", "OCR", "PostgreSQL", "Naveen Kumar"],
   authors: [{ name: "Naveen Kumar N" }],
   openGraph: {
-    title: "Naveen Kumar N — Platform & DevOps Engineer",
-    description: "GitHub administration, CI/CD automation and Infrastructure as Code, backed by 5.5+ years of enterprise engineering.",
+    title: "Naveen Kumar N — Full Stack & DevOps Engineer",
+    description: "5.5+ years building enterprise applications end to end, from code to CI/CD and infrastructure.",
     type: "website",
   },
 };

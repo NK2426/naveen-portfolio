@@ -94,6 +94,9 @@ export default function Hero() {
           <a href={profile.resume} download className="btn btn-ghost">
             Download CV ↓
           </a>
+          <a href={profile.coverLetter} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+            Cover Letter ↗
+          </a>
         </motion.div>
         <motion.div className="hero-status" {...rise(1.15)}>
           <span>

@@ -1,13 +1,13 @@
 export const profile = {
   name: "Naveen Kumar N",
-  title: "Platform & DevOps Engineer",
-  subtitle: "GitHub · CI/CD · Infrastructure as Code",
+  title: "Full Stack & DevOps Engineer",
+  subtitle: "Next.js · NestJS · GitHub Actions · IaC",
   roles: [
-    "Platform & DevOps Engineer",
-    "GitHub Administration & Governance",
+    "Full Stack & DevOps Engineer",
+    "Next.js · NestJS · PostgreSQL",
     "GitHub Actions · CI/CD Automation",
-    "Infrastructure as Code",
-    "Senior Full Stack Developer",
+    "GitHub Administration & IaC",
+    "AI-Enabled Backend Engineer",
     "Team Lead & Mentor",
   ],
   email: "naveen2426kumar@gmail.com",
@@ -18,24 +18,32 @@ export const profile = {
   location: "Tamil Nadu, India",
   education: "B.E. Computer Science & Engineering — Erode Sengunthar Engineering College",
   resume: "/Naveen_Kumar_N_Resume.pdf",
+  coverLetter: "/Naveen_Kumar_N_Cover_Letter.pdf",
   summary:
-    "Platform-minded engineer with 5.5+ years shipping enterprise software across Healthcare, Banking, Government, ERP & E-Commerce. I administer GitHub, build GitHub Actions CI/CD pipelines and manage infrastructure as code — so engineering teams can ship securely, consistently and fast.",
+    "Full Stack & DevOps Engineer with 5.5+ years building enterprise applications across Healthcare, Banking, Government, ERP & E-Commerce — and owning how they ship: GitHub administration, GitHub Actions CI/CD and infrastructure as code.",
 };
 
 export const competencies = [
-  "GitHub Administration",
-  "GitHub Actions & CI/CD",
-  "Infrastructure as Code",
-  "Repo Governance & Security",
-  "Release & Deployment",
   "Full Stack Development",
-  "AI in the SDLC",
+  "GitHub Actions & CI/CD",
+  "System Design & Microservices",
+  "GitHub Administration",
+  "Infrastructure as Code",
+  "AI & LLM Integration",
+  "Performance Optimization",
   "Team Leadership",
 ];
 
 export type SkillGroup = { icon: string; title: string; tags: string[] };
 
 export const skills: SkillGroup[] = [
+  {
+    icon: "◈",
+    title: "Frontend",
+    tags: ["Angular", "React.js", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "SCSS", "Bootstrap"],
+  },
+  { icon: "⬡", title: "Backend", tags: ["Node.js", "Express.js", "NestJS", "TypeORM", "Sequelize"] },
+  { icon: "⬢", title: "Database", tags: ["PostgreSQL", "MongoDB", "MySQL"] },
   {
     icon: "⎇",
     title: "GitHub Platform",
@@ -54,13 +62,6 @@ export const skills: SkillGroup[] = [
     title: "CI/CD & IaC",
     tags: ["GitHub Actions", "Reusable Workflows", "Repo Templates", "Infrastructure as Code", "Docker", "Nginx", "PM2"],
   },
-  {
-    icon: "◈",
-    title: "Frontend",
-    tags: ["Angular", "React.js", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "SCSS", "Bootstrap"],
-  },
-  { icon: "⬡", title: "Backend", tags: ["Node.js", "Express.js", "NestJS", "TypeORM", "Sequelize"] },
-  { icon: "⬢", title: "Database", tags: ["PostgreSQL", "MongoDB", "MySQL"] },
   { icon: "☁", title: "Cloud & Scripting", tags: ["AWS EC2", "Linux", "Git", "JavaScript / TypeScript", "Node.js automation"] },
   {
     icon: "✦",

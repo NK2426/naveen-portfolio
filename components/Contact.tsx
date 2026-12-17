@@ -26,7 +26,7 @@ export default function Contact() {
       />
       <Reveal delay={0.1}>
         <p className="contact-sub">
-          Open to platform engineering, DevOps &amp; GitHub platform roles, plus senior full stack work.
+          Open to senior full stack, DevOps &amp; platform engineering roles, freelance builds and high-impact collaborations.
         </p>
         <div className="ctas center">
           <Magnetic href={`mailto:${profile.email}`} className="btn btn-primary">
@@ -37,6 +37,9 @@ export default function Contact() {
           </Magnetic>
           <Magnetic href={profile.linkedin} className="btn btn-ghost" external>
             LinkedIn ↗
+          </Magnetic>
+          <Magnetic href={profile.coverLetter} className="btn btn-ghost" external>
+            Cover Letter ↗
           </Magnetic>
         </div>
         <div className="contact-cards">
