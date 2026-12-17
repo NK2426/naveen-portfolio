@@ -1,7 +1,7 @@
 export const profile = {
   name: "Naveen Kumar N",
   title: "Full Stack & DevOps Engineer",
-  subtitle: "Next.js · NestJS · GitHub Actions · IaC",
+  subtitle: "Next.js · NestJS · CI/CD",
   roles: [
     "Full Stack & DevOps Engineer",
     "Next.js · NestJS · PostgreSQL",

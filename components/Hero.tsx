@@ -80,7 +80,7 @@ export default function Hero() {
         </motion.p>
         <motion.p className="hero-sum" {...rise(0.85)}>
           <Copy
-            plain="I design and build enterprise web applications across Healthcare, FinTech, ERP, E-Commerce & Raffle platforms — with AI automation, scalable architecture and a strong focus on performance."
+            plain="I design and build enterprise web applications across Healthcare, FinTech, ERP, E-Commerce & Raffle platforms, and own how they ship: GitHub Actions CI/CD, infrastructure as code and secure GitHub workflows."
             themed="Enterprise web applications across Healthcare, FinTech, ERP, E-Commerce & Raffle platforms — reasoned in code, powered by AI automation and calm, scalable architecture."
           />
         </motion.p>
