@@ -62,6 +62,20 @@ export const skills: SkillGroup[] = [
     title: "CI/CD & IaC",
     tags: ["GitHub Actions", "Reusable Workflows", "Repo Templates", "Infrastructure as Code", "Docker", "Nginx", "PM2"],
   },
+  {
+    icon: "⑂",
+    title: "Git & Version Control",
+    tags: [
+      "Git",
+      "Branching & Merge / Rebase",
+      "GitFlow & Trunk-Based",
+      "Pull-Request Reviews",
+      "Semantic Versioning",
+      "Tags & GitHub Releases",
+      "CODEOWNERS",
+      "Git Hooks",
+    ],
+  },
   { icon: "☁", title: "Cloud & Scripting", tags: ["AWS EC2", "Linux", "Git", "JavaScript / TypeScript", "Node.js automation"] },
   {
     icon: "✦",
@@ -223,4 +237,5 @@ export const achievements = [
   "Owned GitHub administration and GitHub Actions CI/CD for production delivery.",
   "Delivered solutions across Healthcare, ERP, FinTech, Government & E-Commerce.",
   "Built scalable backend systems handling large customer datasets.",
+  "Standardised releases with branch protection, semantic-versioned tags and repeatable deployments for safe rollbacks.",
 ];
