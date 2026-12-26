@@ -1,12 +1,11 @@
 export const profile = {
   name: "Naveen Kumar N",
-  title: "Full Stack & DevOps Engineer",
-  subtitle: "Next.js · NestJS · CI/CD",
+  title: "AI Driven Full Stack Developer",
+  subtitle: "Next.js · NestJS · LLMs",
   roles: [
-    "Full Stack & DevOps Engineer",
+    "AI Driven Full Stack Developer",
     "Next.js · NestJS · PostgreSQL",
-    "GitHub Actions · CI/CD Automation",
-    "GitHub Administration & IaC",
+    "LLM Integration · OCR Automation",
     "AI-Enabled Backend Engineer",
     "Team Lead & Mentor",
   ],
@@ -18,18 +17,17 @@ export const profile = {
   location: "Tamil Nadu, India",
   education: "B.E. Computer Science & Engineering — Erode Sengunthar Engineering College",
   resume: "/Naveen_Kumar_N_Resume.pdf",
-  coverLetter: "/Naveen_Kumar_N_Cover_Letter.pdf",
   summary:
-    "Full Stack & DevOps Engineer with 5.5+ years building enterprise applications across Healthcare, Banking, Government, ERP & E-Commerce — and owning how they ship: GitHub administration, GitHub Actions CI/CD and infrastructure as code.",
+    "AI Driven Full Stack Developer with 5.5+ years building enterprise applications across Healthcare, Banking, Government, ERP & E-Commerce — and bringing AI into real products: LLM integration, OCR-driven validation and intelligent automation.",
 };
 
 export const competencies = [
   "Full Stack Development",
-  "GitHub Actions & CI/CD",
-  "System Design & Microservices",
-  "GitHub Administration",
-  "Infrastructure as Code",
   "AI & LLM Integration",
+  "System Design & Microservices",
+  "REST API Development",
+  "OCR & Intelligent Automation",
+  "DevOps & CI/CD",
   "Performance Optimization",
   "Team Leadership",
 ];
@@ -45,22 +43,24 @@ export const skills: SkillGroup[] = [
   { icon: "⬡", title: "Backend", tags: ["Node.js", "Express.js", "NestJS", "TypeORM", "Sequelize"] },
   { icon: "⬢", title: "Database", tags: ["PostgreSQL", "MongoDB", "MySQL"] },
   {
-    icon: "⎇",
-    title: "GitHub Platform",
-    tags: [
-      "Organisations & Teams",
-      "Repo Permissions",
-      "Branch Protection & Rulesets",
-      "Dependabot",
-      "Secret Scanning",
-      "Code Scanning",
-      "GitHub Apps & Integrations",
-    ],
+    icon: "✦",
+    title: "AI & Automation",
+    tags: ["OpenAI", "Codex", "Claude", "Gemini", "Prompt Engineering", "OCR", "Tesseract"],
   },
   {
     icon: "⟳",
-    title: "CI/CD & IaC",
-    tags: ["GitHub Actions", "Reusable Workflows", "Repo Templates", "Infrastructure as Code", "Docker", "Nginx", "PM2"],
+    title: "DevOps & CI/CD",
+    tags: [
+      "GitHub Actions",
+      "Reusable Workflows",
+      "Infrastructure as Code",
+      "Docker",
+      "Nginx",
+      "PM2",
+      "GitHub Administration",
+      "Branch Protection & Rulesets",
+      "Dependabot & Code Scanning",
+    ],
   },
   {
     icon: "⑂",
@@ -77,11 +77,6 @@ export const skills: SkillGroup[] = [
     ],
   },
   { icon: "☁", title: "Cloud & Scripting", tags: ["AWS EC2", "Linux", "Git", "JavaScript / TypeScript", "Node.js automation"] },
-  {
-    icon: "✦",
-    title: "AI & Automation",
-    tags: ["OpenAI", "Codex", "Claude", "Gemini", "Prompt Engineering", "OCR", "Tesseract"],
-  },
   {
     icon: "◇",
     title: "Architecture",

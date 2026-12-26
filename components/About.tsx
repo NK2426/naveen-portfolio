@@ -15,7 +15,7 @@ export default function About() {
         plain={{
           label: "about",
           title: [{ text: "About " }, { text: "me.", gradient: true }],
-          sub: "Full stack engineer who also owns delivery: clean architecture, measurable performance, and CI/CD that ships it safely.",
+          sub: "Senior full stack developer who builds with AI: clean architecture, measurable performance, and LLM features that remove manual work.",
         }}
         themed={{
           label: "core",

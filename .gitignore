@@ -26,3 +26,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# private job-application documents (employer-specific)
+/documents/
+/scripts/gen_docs.py

@@ -1,6 +1,6 @@
 # Naveen Kumar N — Portfolio (Next.js)
 
-A rich, animation-heavy portfolio for **Naveen Kumar N**, Senior Full Stack Developer & AI-Enabled Backend Engineer — built with **Next.js 15 (App Router)**, **TypeScript**, and **Framer Motion**.
+A rich, animation-heavy portfolio for **Naveen Kumar N**, AI Driven Full Stack Developer — built with **Next.js 15 (App Router)**, **TypeScript**, and **Framer Motion**.
 
 ## Run it
 
@@ -47,6 +47,8 @@ components/
   Footer.tsx / BackToTop.tsx
 lib/
   data.ts           # all resume content (single source of truth)
+documents/          # private, git-ignored
+  cover-letters/    # one folder per application, never served by the site
 legacy/             # the original vanilla HTML/CSS/JS version
 ```
 

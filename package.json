@@ -2,7 +2,7 @@
   "name": "naveen-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Portfolio of Naveen Kumar N — Senior Full Stack Developer & AI-Enabled Backend Engineer",
+  "description": "Portfolio of Naveen Kumar N — AI Driven Full Stack Developer",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

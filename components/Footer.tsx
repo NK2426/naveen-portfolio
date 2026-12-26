@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="wrap footer-inner">
         <span>© {year} Naveen Kumar N</span>
         <span>
-          <Copy plain="Full Stack & DevOps Engineer · AI-Enabled Backend" themed="Designed & built with intent" />
+          <Copy plain="AI Driven Full Stack Developer" themed="Designed & built with intent" />
         </span>
       </div>
     </footer>

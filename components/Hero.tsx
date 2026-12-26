@@ -80,7 +80,7 @@ export default function Hero() {
         </motion.p>
         <motion.p className="hero-sum" {...rise(0.85)}>
           <Copy
-            plain="I design and build enterprise web applications across Healthcare, FinTech, ERP, E-Commerce & Raffle platforms, and own how they ship: GitHub Actions CI/CD, infrastructure as code and secure GitHub workflows."
+            plain="I design and build enterprise web applications across Healthcare, FinTech, ERP, E-Commerce & Raffle platforms, and build AI into them: LLM integration, OCR-driven validation and intelligent automation."
             themed="Enterprise web applications across Healthcare, FinTech, ERP, E-Commerce & Raffle platforms — reasoned in code, powered by AI automation and calm, scalable architecture."
           />
         </motion.p>
@@ -93,9 +93,6 @@ export default function Hero() {
           </Magnetic>
           <a href={profile.resume} download className="btn btn-ghost">
             Download CV ↓
-          </a>
-          <a href={profile.coverLetter} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
-            Cover Letter ↗
           </a>
         </motion.div>
         <motion.div className="hero-status" {...rise(1.15)}>
