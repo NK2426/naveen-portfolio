@@ -18,7 +18,7 @@ export const profile = {
   education: "B.E. Computer Science & Engineering — Erode Sengunthar Engineering College",
   resume: "/Naveen_Kumar_N_Resume.pdf",
   summary:
-    "AI Driven Full Stack Developer with 5.5+ years building enterprise applications across Healthcare, Banking, Government, ERP & E-Commerce — and bringing AI into real products: LLM integration, OCR-driven validation and intelligent automation.",
+    "AI Driven Full Stack Developer with 5.5+ years building enterprise applications across Healthcare, Banking, Government, ERP & E-Commerce — turning business needs into secure, scalable tools and automating manual processes with AI, OCR and well-designed data.",
 };
 
 export const competencies = [
@@ -26,7 +26,8 @@ export const competencies = [
   "AI & LLM Integration",
   "System Design & Microservices",
   "REST API Development",
-  "OCR & Intelligent Automation",
+  "Business Process Automation",
+  "SQL & Data Modelling",
   "DevOps & CI/CD",
   "Performance Optimization",
   "Team Leadership",
@@ -41,17 +42,18 @@ export const skills: SkillGroup[] = [
     tags: ["Angular", "React.js", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "SCSS", "Bootstrap"],
   },
   { icon: "⬡", title: "Backend", tags: ["Node.js", "Express.js", "NestJS", "TypeORM", "Sequelize"] },
-  { icon: "⬢", title: "Database", tags: ["PostgreSQL", "MongoDB", "MySQL"] },
+  { icon: "⬢", title: "Database", tags: ["SQL", "PostgreSQL", "MySQL", "MongoDB", "Schema Design", "Query Optimisation"] },
   {
     icon: "✦",
     title: "AI & Automation",
-    tags: ["OpenAI", "Codex", "Claude", "Gemini", "Prompt Engineering", "OCR", "Tesseract"],
+    tags: ["OpenAI", "Codex", "Claude", "Gemini", "Prompt Engineering", "OCR", "Tesseract", "Process Automation"],
   },
   {
     icon: "⟳",
     title: "DevOps & CI/CD",
     tags: [
       "GitHub Actions",
+      "Dev / Staging / Production Releases",
       "Reusable Workflows",
       "Infrastructure as Code",
       "Docker",
@@ -101,10 +103,10 @@ export const experience: Job[] = [
       "Designed & built a scalable Raffle Management platform using Next.js and NestJS.",
       "Engineered secure, high-performance REST APIs — cutting API response times by ~30%.",
       "Built a custom random winner-selection algorithm ensuring fairness, uniqueness & speed at database scale.",
-      "Delivered AI-powered invoice validation using OCR + LLM prompt engineering, plus intelligent forms for automated data extraction.",
+      "Delivered AI-powered invoice validation using OCR + LLM prompt engineering, plus intelligent forms for automated data extraction, replacing manual review.",
       "Shipped secure government digital projects for Middle East clients; supported live enterprise onboarding with minimal downtime.",
       "Administered the team's GitHub organisation — repositories, teams, permissions, branch protection and security features — to keep code changes reviewed and traceable.",
-      "Built GitHub Actions CI/CD pipelines and managed infrastructure as code for consistent, repeatable build, test and production deployments.",
+      "Built GitHub Actions CI/CD pipelines and managed infrastructure as code for consistent, repeatable releases across dev, staging and production.",
       "Led architecture discussions, production deployments, code reviews & mentored junior developers.",
     ],
     tags: ["GitHub Actions", "IaC", "Next.js", "NestJS", "PostgreSQL", "AI / OCR"],
@@ -139,10 +141,10 @@ export const experience: Job[] = [
     company: "Infosys Limited",
     points: [
       "Developed Angular libraries for enterprise banking applications.",
-      "Worked on secure US banking projects.",
+      "Worked on secure US banking projects in a controlled, compliance-driven process with mandatory reviews, change tracking and audit trails.",
       "Improved UI performance and application maintainability.",
     ],
-    tags: ["Angular", "Banking", "Libraries"],
+    tags: ["Angular", "Banking", "Compliance"],
   },
   {
     date: "Feb 2022 — Aug 2022",
@@ -188,21 +190,21 @@ export type Project = {
 export const projects: Project[] = [
   {
     index: "01",
+    icon: "🧾",
+    title: "AI Invoice Validation System",
+    description:
+      "Turns a manual checking process into an automated one: Tesseract OCR reads each invoice, then prompt-engineered LLM validation extracts and verifies the data.",
+    tags: ["OCR", "Tesseract", "OpenAI / LLM", "Prompt Engineering", "Process Automation"],
+    metrics: ["🤖 Automated verification", "📉 Manual effort ↓"],
+  },
+  {
+    index: "02",
     icon: "🎯",
     title: "Raffle Management Platform",
     description:
       "Multi-tenant raffle platform with coupon validation, a custom winner-selection engine, reporting dashboards and integrated payments — built to draw winners fairly and instantly from massive databases.",
     tags: ["Next.js", "NestJS", "PostgreSQL", "Multi-Tenant SaaS"],
     metrics: ["⚡ ~30% faster APIs", "🔒 Enterprise-grade"],
-  },
-  {
-    index: "02",
-    icon: "🧾",
-    title: "AI Invoice Validation System",
-    description:
-      "OCR + LLM-powered platform that reads, extracts and verifies invoice data automatically — combining Tesseract OCR with prompt-engineered validation to eliminate manual review.",
-    tags: ["OCR", "Tesseract", "OpenAI / LLM", "Prompt Engineering"],
-    metrics: ["🤖 Automated verification", "📉 Manual effort ↓"],
   },
   {
     index: "03",

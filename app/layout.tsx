@@ -26,8 +26,8 @@ const mono = localFont({
 export const metadata: Metadata = {
   title: "Naveen Kumar N — AI Driven Full Stack Developer",
   description:
-    "Naveen Kumar N — AI Driven Full Stack Developer. 5.5+ years building enterprise applications with Next.js, NestJS and Node.js, with AI features powered by LLMs and OCR.",
-  keywords: ["AI Driven Full Stack Developer", "Full Stack Developer", "AI Developer", "LLM", "DevOps", "Next.js", "NestJS", "React", "Node.js", "AI", "OCR", "PostgreSQL", "Naveen Kumar"],
+    "Naveen Kumar N — AI Driven Full Stack Developer. 5.5+ years building enterprise applications with Next.js, NestJS and Node.js, automating manual business processes with AI, OCR and SQL-backed systems.",
+  keywords: ["AI Driven Full Stack Developer", "Full Stack Developer", "AI Developer", "Business Process Automation", "SQL", "JavaScript", "LLM", "DevOps", "Next.js", "NestJS", "React", "Node.js", "AI", "OCR", "PostgreSQL", "Naveen Kumar"],
   authors: [{ name: "Naveen Kumar N" }],
   openGraph: {
     title: "Naveen Kumar N — AI Driven Full Stack Developer",

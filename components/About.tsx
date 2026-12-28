@@ -15,7 +15,7 @@ export default function About() {
         plain={{
           label: "about",
           title: [{ text: "About " }, { text: "me.", gradient: true }],
-          sub: "Senior full stack developer who builds with AI: clean architecture, measurable performance, and LLM features that remove manual work.",
+          sub: "Full stack developer who starts with the business problem, then builds secure tools that remove manual work.",
         }}
         themed={{
           label: "core",
@@ -53,7 +53,7 @@ export default function About() {
           <div className="facts">
             <div>
               <span className="kicker">Focus</span>
-              AI-Enabled Backend Engineering
+              Business Process Automation &amp; AI
             </div>
             <div>
               <span className="kicker">Education</span>
